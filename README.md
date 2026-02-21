@@ -14,6 +14,12 @@ Go developer in Toronto, building CLI tools and backend systems.
 - [Building Resilient HTTP Clients in Go](https://clarabennettdev.github.io/2026/02/19/building-resilient-http-clients-in-go.html)
 - [Small Go Patterns That Make Your Code Instantly Cleaner](https://dev.to/clarabennettdev/5-small-go-patterns-that-make-your-code-instantly-cleaner-5917)
 
+### LogPilot demo
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/clarabennettdev/logpilot/main/docs/demos/demo-json.gif" alt="LogPilot — JSON log viewing" width="720">
+</p>
+
 ### Open source
 
 I contribute to projects I use — mostly in the Go ecosystem. Recent PRs to [Grafana Tempo](https://github.com/grafana/tempo), [Kong/kongctl](https://github.com/Kong/kongctl), [charmbracelet/wishlist](https://github.com/charmbracelet/wishlist), and others.
