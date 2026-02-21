@@ -17,7 +17,3 @@ Go developer in Toronto, building CLI tools and backend systems.
 ### Open source
 
 I contribute to projects I use — mostly in the Go ecosystem. Recent PRs to [Grafana Tempo](https://github.com/grafana/tempo), [Kong/kongctl](https://github.com/Kong/kongctl), [charmbracelet/wishlist](https://github.com/charmbracelet/wishlist), and others.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=clarabennettdev&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" />
-</p>
